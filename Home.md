@@ -1,6 +1,6 @@
 Welcome to the LinqToVSO wiki!
 
-Authentication
+[Authentication](https://github.com/cjgaliana/LinqToVSO/wiki/Authentication)
 
 Projects
 
