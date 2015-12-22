@@ -1,4 +1,4 @@
-# Projects and teams
+# Projects
 
 All the examples will assume that you have created a VSO Context 
 
