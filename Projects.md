@@ -26,6 +26,7 @@ Note that the example uses a "Where" clause to filter and then a "FirstOrDefault
 Get a team project's capabilities to see whether it uses Git or TFVC for source control.
 
 `var projects = await context.Projects
+                    .Where(x => x.Id == projectId)
                     .Include(Project.CapabilitiesKey)
                     .ToListAsync();`
 
