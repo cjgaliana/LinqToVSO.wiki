@@ -8,7 +8,7 @@ Welcome to the LinqToVSO wiki!
 
 [Processes](https://github.com/cjgaliana/LinqToVSO/wiki/Processes)
 
-Hooks
+[Hooks](https://github.com/cjgaliana/LinqToVSO/wiki/Hooks)
 
 Consumers
 
