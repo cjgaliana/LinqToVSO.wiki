@@ -6,6 +6,8 @@ Welcome to the LinqToVSO wiki!
 
 [Teams](https://github.com/cjgaliana/LinqToVSO/wiki/Teams)
 
+[Processes](https://github.com/cjgaliana/LinqToVSO/wiki/Processes)
+
 Hooks
 
 Consumers
