@@ -8,10 +8,6 @@ Welcome to the LinqToVSO wiki!
 
 [Processes](https://github.com/cjgaliana/LinqToVSO/wiki/Processes)
 
-[Hooks](https://github.com/cjgaliana/LinqToVSO/wiki/Hooks)
-
-Consumers
-
-Publishers
+[Hooks (Consumers/Publishers)](https://github.com/cjgaliana/LinqToVSO/wiki/Hooks)
 
 Subscriptions
