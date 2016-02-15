@@ -7,7 +7,7 @@ All the examples will assume that you have created a VSO Context
 
 ## Get a list of processes
 
-`var processes = await context .Processes.ToListAsync();`
+`var processes = await context.Processes.ToListAsync();`
 
 ## Get a process
-`var process = await context .Processes.Where(x=>x.Id == processId).ToListAsync();`
+`var process = await context.Processes.Where(x=>x.Id == processId).ToListAsync();`
